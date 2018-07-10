@@ -1,3 +1,3 @@
-[External TEALS Repos]
-[Using Git]
-[Curriculum Development]
++ [[External TEALS Repos]]
++ [[Using Git]]
++ [[Curriculum Development]]
