@@ -1,4 +1,5 @@
-Sidebar for Sub Topic
+#### Sidebar for Sub Topic
 
-[[Home]]
-[[Foo]]
+- [[Home]]
+
+- [[Foo]]
