@@ -1,0 +1,1 @@
+Tip for locating issues that have not been assigned to a given project: use the search `org:TEALSK12 is:open type:issue no:project` → https://github.com/search?q=org%3ATEALSK12+is%3Aopen+type%3Aissue+no%3Aproject
