@@ -1,3 +1,5 @@
+The following is a sketch of the kind of structure + content we need for the TEALS wiki on GitHub:
+
 - Overview of TEALS Resources
   + Developers
   + Teachers, Instructors, TAs
