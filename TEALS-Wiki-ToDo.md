@@ -1,4 +1,4 @@
-The following is a sketch of the kind of structure + content we need for the TEALS wiki on GitHub:
+The following is a sketch of the kind of structure + content we need for the TEALS wiki on GitHub. Also see the [[Wiki Index]] page, which contains a mix of existing & desired pages.
 
 - Overview of TEALS Resources
   + Developers
