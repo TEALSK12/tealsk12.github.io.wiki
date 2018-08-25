@@ -1,2 +1,3 @@
 - [GitHub Flavored Markdown Spec](https://github.github.com/gfm/)
 - [Mastering Markdown](https://guides.github.com/features/mastering-markdown/)
+- [GitHub-Flavored Markdown Plug-In for Chrome](https://chrome.google.com/webstore/detail/markdown-viewer/ckkdlimhmcjmikdlpkmbgfkaikojcbjk)
