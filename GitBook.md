@@ -1,0 +1,4 @@
+- [TEALS GitBook Home](https://www.gitbook.com/@tealsk12/spaces)
+- [Intro to CompSci 1](https://tealsk12.gitbook.io/intro-cs/)
+- [Intro to CompSci 2](https://tealsk12.gitbook.io/intro-cs-2/)
+- [AP CS A Computer Science](https://tealsk12.gitbook.io/apcsa/)
