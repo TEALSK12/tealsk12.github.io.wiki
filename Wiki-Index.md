@@ -1,3 +1,4 @@
+- [[Curriculum Development]]
 - [[External TEALS Repos]]
 - [[Git|Using Git]]
 - [[GitBook]]
